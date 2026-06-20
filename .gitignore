@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+[Dd]ebug/
+[Rr]elease/
+*.user
+.vs/
+
+# Rider / IDE
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# CodeBoarding output generated in target repos (never this repo)
+.codeboarding/
